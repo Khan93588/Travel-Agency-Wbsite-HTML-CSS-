@@ -1,0 +1,347 @@
+nav{
+    height: 130px;
+    background-color: #707070;
+ background-image: linear-gradient(#BF40BF,#5D3FD3);
+ position: fixed;
+ top: 0%;
+ width: 100%;
+ z-index: 1000;
+}
+#logo{
+    border-radius: 50%;
+    margin-left: 3%;
+}
+@import url('https://fonts.cdnfonts.com/css/ghost-stories-deluxe');
+#headlogo{
+    font-family: 'Ghost Stories Deluxe', sans-serif;
+    font-size: 38px;
+    margin-left: 5px;
+    margin-bottom: 20px;
+    background-image: linear-gradient(#15131b,#DAA520,#0d0d0e);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+  
+@import url('https://fonts.cdnfonts.com/css/bangela');
+@import url('https://fonts.cdnfonts.com/css/meldina');
+#navbarTogglerDemo03{
+    font-size: 30px;
+    padding-left: 50px;
+    padding-right: 40px;
+    font-family: 'Meldina', sans-serif;
+}
+.nav-item .nav-link{
+    background-image: linear-gradient(#39c8f3,#f4fcf4);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.nav-item .nav-link:hover{
+    color: white;
+    list-style: none;
+}
+
+
+  body{
+    background-color: #ffffff;
+    background-image: linear-gradient(315deg, #ffffff 0%, #91a6ff 74%);
+  }
+
+h1{
+    text-align: center;
+    /* font-family: 'Bangela', sans-serif; */
+    font-family: 'Ghost Stories Deluxe' ;
+    font-size: 45px;
+    color: black;
+    text-transform: uppercase;
+    margin-top: 50px;
+    cursor: pointer;
+}
+#headspan{
+    color: #f70656;
+    font-size: 57px;
+ 
+}
+h1::after{
+    content: "";
+    background: rgb(3, 243, 23);
+    display:block;
+    height: 3px;
+    width: 300px;
+    margin: 1rem 42rem auto;
+}
+.iconsdivs{
+    margin: 30px 40px auto;
+    /* background-color: red; */
+    width: 400px;
+    /* border: 2px solid greenyellow; */
+    border-radius: 30px;
+    
+    
+}       
+#icons{
+    /* margin-left: 150px; */
+  
+    display: flex;
+    justify-content: center;
+   
+}
+.icon-content{
+    /* background-color: aqua; */
+    /* text-align: center; */
+}
+h3{
+    color: black;
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    font-family: 'Ghost Stories Deluxe', sans-serif;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 20px;
+}
+.halfshadeshead{
+    color: rgb(177, 60, 118);
+    font-size: 27px;
+}
+.halfshadeshead::after{
+    content: "";
+    background: gray;
+    display: block;
+    height: 3px;
+    width: 200px;
+    margin: 10px 100px auto;
+}
+/* .halfshadeshead::after:hover{
+    background: yellowgreen;
+    width: 220px;
+    cursor: pointer;
+} */
+.halfshadeshead:hover{
+ color: white;
+    cursor: pointer;
+}
+.hide{
+    color: white;
+    opacity: 0.9;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 2px 20px auto 20px;
+    padding: 10px;
+}
+.iconsdivs:hover {
+    /* background: linear-gradient(rgba(0,0,0,0.5),#008000); */
+    cursor: pointer;
+    /* color: purple; */
+    background: linear-gradient(rgba(0,0,0,0.5),#BF40BF 40%,#5D3FD3 70%);
+    box-shadow: -5px 5px 10px 0 rgba(0,0,0,0.4);
+    transition: 0.5s;
+
+}
+.content-div{
+    /* background-color: red; */
+    margin: 180px 20px 10px auto;
+    border-radius: 30px;
+    /* border: 2px solid silver; */
+   box-shadow: 2px 2px 2px silver;
+}
+#headspani{
+    color: rgb(238, 238, 238);
+    font-size: 75px;
+}
+.cont-head{
+    font-size: 70px;
+    font-family: 'Meldina', sans-serif;
+    text-transform: capitalize;
+    color:#63067a;
+    padding: 10px 20px 10px auto;
+}
+hr{
+    border: 3px solid blue;
+    margin-top: 20px;
+}
+.card{
+    border-radius: 20px;
+    background-color: transparent;
+    outline: none;
+    background-size: cover;
+    border: 2px solid purple;
+    box-shadow: 10px 8px 40px palevioletred;
+    background-blend-mode: soft-light;
+}
+.card:hover{
+    transform: scale(0.8);
+    cursor: pointer;
+    transition: all 1s ease-in-out 0s;
+ }
+ .card:hover .card-para {
+    opacity: 1; /* Show the title on hover */
+  }
+  
+.card-title{
+    text-align: center;
+    font-family: 'Ghost Stories Deluxe', sans-serif;
+    color: #63067a;
+    font-size: 27px;
+}
+.card-para{
+    text-align: center;
+    font-family: 'Meldina', sans-serif;
+    font-size: 22px;
+    opacity: 0; /* Initially hide the title */
+    transition: opacity 0.3s ease; /* Smooth transition */
+}
+.ghead{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Ghost Stories Deluxe', sans-serif;
+    margin: 20px 0px 20px auto;
+}
+.ghead::after{
+    content: "";
+    background: greenyellow;
+    display:block;
+    height: 3px;
+    width: 300px;
+    margin: 1rem 42rem auto;
+}
+.fa-solid {
+    font-size: 60px;
+    color: rgb(252, 119, 10);
+    padding-top: 10px;
+}
+.box-contant{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+
+}
+.contantus{
+    text-align: center;
+    letter-spacing: 2px;
+    font-family: 'Meldina', sans-serif;
+    font-size: 30px;
+    margin: 20px 10px auto;
+}
+#contact {
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 600px;
+}
+
+form {
+    width: 100%;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    margin-top: 40px;
+}
+
+.form-group {
+    width: 48%;
+}
+
+.full-width {
+    width: 100%;
+}
+
+label {
+    display: block;
+    font-family: 'Meldina', sans-serif;
+    font-size: 25px;
+    color: rgb(255, 102, 0);
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid silver;
+    background-color: transparent;
+    font-size: 20px;
+    color: #0f0d0d;
+}
+
+textarea {
+    resize: 50px;
+}
+
+.submit-btn {
+    background-color: red;
+    color: #fff;
+    border: none;
+    margin-left: 50%;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    
+}
+
+.submit-btn:hover {
+    background-color: #cc0000;
+}
+footer {
+    background-color: #707070;
+    background-image: linear-gradient(#BF40BF,#5D3FD3);
+    padding: 40px 0;
+    color: #fff;
+    margin-top: 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0px auto;
+    padding: 0px 20px;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #fd0303;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+}
+
+.footer-item i {
+    font-size: 24px;
+    margin-right: 10px;
+    color: #fff;
+}
+
+.footer-item p {
+    margin: 0;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    color: #f0efef;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+/* Add some hover effects for interaction */
+.footer-item p:hover {
+    color: #ccc;
+    cursor: pointer;
+}
